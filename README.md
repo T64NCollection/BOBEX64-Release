@@ -37,6 +37,12 @@ Chill Pill was inspired by the sound and control layout of the DOD FX64 Ice Box.
 
 The Windows VST3 was tested in REAPER on two Windows computers. The owner also checked controls, bypass, project recall and mono rendering. Automated Windows tests cover the processing core, routing, processor and editor. The standalone app is included in the package.
 
+## Help us out — for science! 🧊
+
+If you have an original DOD FX64 Ice Box and would like to donate one to the project for research, we'd love to put it on the test bench. A loan or pedal-only recordings would also be a big help. Having an original to compare would help us check our assumptions and refine Chill Pill.
+
+If you'd like to help, please [open an issue](https://github.com/T64NCollection/BOBEX64-Release/issues) so we can get in touch. There's no need to buy or modify a pedal just to help.
+
 ## Credits
 
 Chill Pill was developed with substantial AI assistance, including implementation, circuit research, testing and documentation. The project's human creator directed the design, evaluated the sound, and tested it in REAPER.
