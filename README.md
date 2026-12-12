@@ -10,7 +10,7 @@ A free stereo chorus plug-in inspired by the DOD FX64 Ice Box. Chill Pill brings
 
 **Version 0.1.0 (M005)** is prepared for Windows x64 as a VST3 plug-in and a standalone app.
 
-Download the Windows ZIP from [GitHub Releases](https://github.com/T64NCollection/BOBEX64-Release/releases). The ZIP includes an illustrated quick-start guide, installation instructions and a checksum list. A separate ZIP checksum is also provided.
+The Windows download is being prepared and will appear on [GitHub Releases](https://github.com/T64NCollection/BOBEX64-Release/releases) when published. The ZIP includes an illustrated quick-start guide, installation instructions and a checksum list. A separate ZIP checksum is also prepared.
 
 Chill Pill is unsigned, so Windows SmartScreen or antivirus software may show a warning. Download it from the official release page and use it at your own risk.
 
