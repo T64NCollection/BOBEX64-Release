@@ -1,0 +1,82 @@
+BOBEX64 CHILL PILL
+Stereo chorus for Windows x64  |  Version 0.1.0  |  Build M005
+
+Right-click the ZIP and choose Extract All. Pick either way to play.
+Use the VST3 in a recording project or open the standalone app to play
+through an audio interface. You can use either one on its own.
+
+INSTALL THE VST3
+
+1. Close your recording software. Open the extracted VST3 folder.
+
+2. If you're updating, move the old BOBEX64 Chill Pill.vst3 folder to
+   a backup location outside all plug-in scan folders. Keep one copy
+   in your DAW's scan paths.
+
+3. Copy the entire folder named BOBEX64 Chill Pill.vst3 into
+
+   C:\Program Files\Common Files\VST3\
+
+   Windows may ask for administrator permission. Keep the Contents
+   folder and everything inside it together. The finished path is
+
+   C:\Program Files\Common Files\VST3\BOBEX64 Chill Pill.vst3\Contents\
+
+4. Open your 64-bit VST3 host. In REAPER, click FX on a track, search
+   for Chill Pill and double-click the VST3 effect by BOB. Look for M005
+   between the IN and OUT meters.
+
+5. Play some audio. For live guitar, choose the instrument input, arm
+   the track and enable input monitoring. Start with low speaker or
+   headphone volume. Click the black footswitch to compare sounds.
+   The red light means the chorus is on.
+
+PLAY WITHOUT A DAW
+
+Open Standalone\BOBEX64 Chill Pill.exe from the extracted folder.
+Choose Options > Audio/MIDI Settings and select your audio interface,
+instrument input and playback outputs. Start at low volume. Check the
+routing before turning off Mute audio input. If you hear a second dry
+signal, check direct monitoring on your interface.
+
+FIND YOUR SOUND
+
+Start with Reference Match. Play a ringing chord and adjust one knob
+at a time. Double-click a knob to reset it to the value shown here.
+
+  ICE      0.33      Adds more chorus as you turn it up.
+  COLD     1.40 Hz   Sets how fast the sound moves.
+  DEEP     0.50      Sets how far the pitch swings.
+  FREEZE   0.50      Brightens or darkens the chorus signal.
+
+Try Subtle Doubler for a gentle layer or Glassy 90s Clean for a brighter
+sweep. There are 11 factory presets. Use the DAW's preset list or the
+menu above the pedal in the standalone app. Choosing a preset leaves
+the footswitch as you set it.
+
+Saved projects recall their settings. If you used an older build, render
+again from the original track to hear the new mono-compatible chorus.
+An existing audio export keeps its original sound.
+
+TROUBLESHOOTING
+
+Missing in REAPER? Open Options > Preferences > Plug-ins > VST. Check
+the install path, then use Re-scan to look for new or updated plug-ins.
+You can leave the cache alone. Make sure you copied the complete folder.
+
+Missing VCRUNTIME140.dll, VCRUNTIME140_1.dll or MSVCP140.dll? Install
+or repair Microsoft's Visual C++ v14 Redistributable for x64, then
+reopen the app or repeat the plug-in scan. Microsoft provides it here.
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/
+
+No chorus? Check that audio reaches the IN meter, the red light is on,
+ICE is above zero and the DAW's FX chain is enabled.
+
+Windows may show a warning because this build is unsigned. Use a copy
+from a source you trust. SHA256SUMS.txt lists the files in this package.
+
+REMOVE OR RESTORE
+
+Close your DAW and the standalone app. Remove only the BOBEX64 Chill
+Pill.vst3 folder you copied. To roll back, put your backup in its place.
+To remove the standalone app, delete its extracted folder.

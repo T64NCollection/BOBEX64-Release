@@ -1,0 +1,10 @@
+BOBEX64 Chill Pill 0.1.0  |  Third-party notices
+
+Built with JUCE 8.0.12. This folder contains the framework license and
+notices for its audio, graphics and VST3 components. The original JUCE
+dependency list and relative links can also be viewed online.
+https://github.com/juce-framework/JUCE/blob/29396c22c93392d6738e021b83196283d6e4d850/LICENSE.md
+
+This software is based in part on the work of the Independent JPEG Group.
+VST is a trademark of Steinberg Media Technologies GmbH.
+Third-party components remain subject to their respective licenses.
