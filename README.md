@@ -8,13 +8,19 @@ A free stereo chorus plug-in inspired by the DOD FX64 Ice Box. Chill Pill brings
 
 ## Download
 
-**Version 0.1.0 (M005)** is available for Windows x64 as a VST3 plug-in and a standalone app.
+**Version 0.1.0 (M005)** is available for Windows x64 (VST3 and standalone) and Apple Silicon Macs (Audio Unit).
 
 [Download Chill Pill for Windows](https://github.com/T64NCollection/BOBEX64-Release/releases/download/v0.1.0/BOBEX64-Chill-Pill-0.1.0-Windows-x64.zip) or visit the [v0.1.0 release page](https://github.com/T64NCollection/BOBEX64-Release/releases/tag/v0.1.0). The ZIP includes an illustrated quick-start guide, installation instructions and a checksum list. A separate ZIP checksum is available on the release page.
 
-Chill Pill is unsigned, so Windows SmartScreen or antivirus software may show a warning. Download it from the official release page and use it at your own risk.
+The Windows build is unsigned, so Windows SmartScreen or antivirus software may show a warning. Download it from the official release page and use it at your own risk.
 
 See [Windows installation](WINDOWS_INSTALL.txt) for setup and troubleshooting.
+
+### macOS (Apple Silicon)
+
+[Download Chill Pill for Mac](https://github.com/T64NCollection/BOBEX64-Release/releases/download/v0.1.0/BOBEX64-Chill-Pill-0.1.0-macOS-Apple-Silicon-AU.zip) — AUv2, macOS 15 or later. Tested successfully in Logic Pro.
+
+Quit your DAW, extract the ZIP and copy the entire component into `~/Library/Audio/Plug-Ins/Components/`. Reopen your DAW and rescan if necessary. The included illustrated guide explains installation. The AU is ad-hoc signed, not notarized by Apple. If macOS blocks it, check Privacy & Security for Open Anyway, if offered and you trust the download.
 
 ## Controls
 
@@ -35,7 +41,7 @@ Chill Pill supports mono, stereo and mono-to-stereo processing. Its stereo outpu
 
 Chill Pill was inspired by the sound and control layout of the DOD FX64 Ice Box. We studied the original circuit and used pedal demo recordings to guide listening comparisons. We did not have an original pedal available for direct measurement, so the result is our interpretation of its character.
 
-The Windows VST3 was tested in REAPER on two Windows computers. The owner also checked controls, bypass, project recall and mono rendering. Automated Windows tests cover the processing core, routing, processor and editor. The standalone app is included in the package.
+The Windows VST3 was tested in REAPER on two Windows computers. The owner also checked controls, bypass, project recall and mono rendering. Automated Windows tests cover the processing core, routing, processor and editor. The standalone app is included in the Windows package. The native Apple Silicon AU passed Apple’s AU validator and was successfully tested in Logic Pro by an independent tester.
 
 ## Help us out — for science! 🧊
 
